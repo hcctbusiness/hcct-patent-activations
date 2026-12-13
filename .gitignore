@@ -1,0 +1,5 @@
+# Seller-side state and secrets must never be committed here.
+*.key
+*-private.json
+backup-passphrase.txt
+state-*.json

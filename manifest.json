@@ -1,0 +1,12 @@
+{
+  "expires_at": "2026-12-27",
+  "format": "hcct-registry-manifest/2",
+  "generated_at": "2026-12-13T15:06:47Z",
+  "issued_at": "2026-12-13",
+  "key_id": "hcct-patent-registry-2026-12",
+  "prefix_len": 1,
+  "product": "patent",
+  "signature": "AaempshhcHttB_Y8TkZ5dQLusabYSe4ottbWj3W2gnogJuIGsjtLFOkubxtPvfybrktFuo8e7L7m6YtwTMzp-A",
+  "total_entries": 3,
+  "version": 1
+}

@@ -1,0 +1,20 @@
+{
+  "entries": [
+    {
+      "e": "2026-01-01",
+      "h": "f2fcd307c121b0cccb68eed1e32a1668f71dfac87b576000f826636f8528a804",
+      "m": "",
+      "n": null,
+      "s": "a",
+      "t": "STD",
+      "x": 0
+    }
+  ],
+  "format": "hcct-registry-shard/2",
+  "key_id": "hcct-patent-registry-2026-12",
+  "prefix": "f",
+  "product": "patent",
+  "registry_version": 1,
+  "signature": "X1m0uqnhAi2KXewbHcvoaSDAGEzIKu2RHw5TLtPdzYNee9Z2RbRjp4Qm8cZd1-9EAbr7wIg31dtWXazA8Qd7VA",
+  "version": 1
+}

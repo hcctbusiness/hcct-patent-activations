@@ -1,0 +1,4 @@
+# Every change requires HCCT review; registry content is
+# machine-published and signed — manual edits are refused
+# by clients at signature verification.
+* @hcctbusiness

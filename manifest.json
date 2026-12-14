@@ -1,12 +1,12 @@
 {
   "expires_at": "2026-12-28",
   "format": "hcct-registry-manifest/2",
-  "generated_at": "2026-12-14T01:22:16Z",
+  "generated_at": "2026-12-14T08:54:39Z",
   "issued_at": "2026-12-14",
   "key_id": "hcct-patent-registry-2026-12",
   "prefix_len": 1,
   "product": "patent",
-  "signature": "mN3PTPOS96b2FBBX2zPJl2kx-O-BA2NytqGN1AAX-j8jRqL2ueVJP6sW-p8kMuaIeEPMvFP2IVpL6-DG-4f8Jg",
-  "total_entries": 3,
-  "version": 2
+  "signature": "OLu6pguwNZuNktUyTKiSri69-QcUFgO1ucUqiKIZWBBd1786bIrRhsqP7COiw0d5Fbrg2SHhyVPkQVLcsZG8rg",
+  "total_entries": 1024,
+  "version": 3
 }
